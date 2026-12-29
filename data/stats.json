@@ -1,17 +1,71 @@
 {
- "channel": "Ducky bhai shorts",
- "updated": "2026-12-29T08:33+05:00",
+ "channel": "1 Minute Maloomat",
+ "updated": "2026-12-29T23:06+05:00",
  "subs": 57,
- "views": 6334,
- "count": 48,
+ "views": 6336,
+ "count": 54,
  "history": [
   {
    "date": "2026-12-29",
-   "views": 6334,
+   "views": 6336,
    "subs": 57
   }
  ],
  "videos": [
+  {
+   "id": "JTUO-FRy39A",
+   "title": "پیاز کاٹتے وقت آنسو کیوں آتے ہیں؟",
+   "date": "2026-12-29T09:04:00Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "L_W0TdKXOYQ",
+   "title": "سونا اصل میں کہاں سے آتا ہے؟ کائنات کا حیرت انگیز راز!",
+   "date": "2026-12-29T08:57:21Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "aLO0D3wFJZY",
+   "title": "کیا یہ جاندار کبھی مر نہیں سکتا؟ 😱 | Immortal Jellyfish Facts #Shorts",
+   "date": "2026-12-29T08:25:18Z",
+   "privacy": "public",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "ii8iCx9RokQ",
+   "title": "Aik Badal Ka Wazan Kitna Hota Hai? ☁️",
+   "date": "2026-12-29T08:21:40Z",
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "8AfS9hCAGoc",
+   "title": "3 दिल और 9 दिमाग वाला रहस्यमयी जीव! 🐙 #Shorts",
+   "date": "2026-12-29T08:15:26Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "v2KDJPwm5U8",
+   "title": "इस ग्रह पर होती है कांच की जानलेवा बारिश! 😱 | HD 189733b Facts",
+   "date": "2026-12-29T05:58:35Z",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "cgwRNx9IeMw",
    "title": "Mandi ki tayariyan 💫 #viral #duckybhai #subscribe #ytshorts #shortsvideo #mandi #aroobjatoivlogs",
@@ -407,61 +461,7 @@
    "views": 49,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "yph0zaZXgco",
-   "title": "Susral Walon Ke Samne Wife Ko Roast Kar Diya 😱😂 | Aroob Se Dosti Ho Gai 😍 #duckybhai #viral #foryou",
-   "date": "2024-04-26T08:44:47Z",
-   "privacy": "public",
-   "views": 28,
-   "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "9cSGDuPcccM",
-   "title": "Living In A Car For 24Hr Challenge 🚗😱 #duckybhai #duckybhaivlogs #viral #viralvideo #foryou #family",
-   "date": "2024-04-26T08:29:19Z",
-   "privacy": "public",
-   "views": 542,
-   "likes": 15,
-   "comments": 0
-  },
-  {
-   "id": "JJeecqxEfKc",
-   "title": "Aroob prhany lagi ha | #duckybhai #duckybhaivlogs #viral #viralvideo #foryou #family #youtubeshorts",
-   "date": "2024-04-26T08:16:57Z",
-   "privacy": "public",
-   "views": 520,
-   "likes": 17,
-   "comments": 0
-  },
-  {
-   "id": "o6T4pZTkNDA",
-   "title": "Thank you guys support subscribe kro❤ #duckybhai #duckybhaivlogs #viral #viralvideo #foryou #shorts",
-   "date": "2024-04-25T21:37:40Z",
-   "privacy": "public",
-   "views": 27,
-   "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "3mHmp5317Tg",
-   "title": "Ghar walow ko surprise from Ducky bhai #duckybhai #duckybhaivlogs #viral #viralvideo #viralshorts",
-   "date": "2024-04-25T21:13:36Z",
-   "privacy": "public",
-   "views": 460,
-   "likes": 19,
-   "comments": 0
-  },
-  {
-   "id": "Rq_Taqqm1yo",
-   "title": "BåDxBl00D is Live again....",
-   "date": "2020-10-17T08:21:40Z",
-   "privacy": "private",
-   "views": 4,
-   "likes": 1,
-   "comments": 0
   }
  ],
- "error": "29 Dec 08:33 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
+ "error": "29 Dec 23:06 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
 }
