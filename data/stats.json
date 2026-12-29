@@ -1,6 +1,6 @@
 {
  "channel": "Ducky bhai shorts",
- "updated": "2026-12-29T08:28+05:00",
+ "updated": "2026-12-29T08:33+05:00",
  "subs": 57,
  "views": 6334,
  "count": 48,
@@ -463,5 +463,5 @@
    "comments": 0
   }
  ],
- "error": ""
+ "error": "29 Dec 08:33 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
 }
