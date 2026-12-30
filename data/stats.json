@@ -1,17 +1,31 @@
 {
  "channel": "1 Minute Maloomat",
- "updated": "2026-12-29T23:06+05:00",
+ "updated": "2026-12-30T20:16+05:00",
  "subs": 57,
- "views": 6336,
- "count": 54,
+ "views": 6344,
+ "count": 55,
  "history": [
   {
    "date": "2026-12-29",
    "views": 6336,
    "subs": 57
+  },
+  {
+   "date": "2026-12-30",
+   "views": 6344,
+   "subs": 57
   }
  ],
  "videos": [
+  {
+   "id": "e0xBXeYCryg",
+   "title": "آسمانی بجلی سورج سے زیادہ گرم کیسے ہے؟",
+   "date": "2026-12-30T05:00:19Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "JTUO-FRy39A",
    "title": "پیاز کاٹتے وقت آنسو کیوں آتے ہیں؟",
@@ -341,7 +355,7 @@
    "title": "Ducky bhai with wife Aroob jatoi #cutecuple #cutecouplesstatus  #duckybhai #aroobjatoivlogs",
    "date": "2024-04-27T14:28:00Z",
    "privacy": "public",
-   "views": 8,
+   "views": 12,
    "likes": 1,
    "comments": 0
   },
@@ -452,16 +466,7 @@
    "views": 89,
    "likes": 3,
    "comments": 0
-  },
-  {
-   "id": "ozzcFvSSalY",
-   "title": "Surprising My Wife With A Rs1,500,000 Gucci Bag 😱 | Wedding Anniversary Gift 😍 | Emotional❤️ #viral",
-   "date": "2024-04-26T10:15:22Z",
-   "privacy": "public",
-   "views": 49,
-   "likes": 2,
-   "comments": 0
   }
  ],
- "error": "29 Dec 23:06 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
+ "error": "30 Dec 20:16 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
 }
