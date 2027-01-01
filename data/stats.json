@@ -1,9 +1,9 @@
 {
  "channel": "1 Minute Maloomat",
- "updated": "2026-12-31T23:49+05:00",
+ "updated": "2027-01-01T22:29+05:00",
  "subs": 57,
- "views": 6345,
- "count": 57,
+ "views": 6346,
+ "count": 58,
  "history": [
   {
    "date": "2026-12-29",
@@ -19,9 +19,23 @@
    "date": "2026-12-31",
    "views": 6345,
    "subs": 57
+  },
+  {
+   "date": "2027-01-01",
+   "views": 6346,
+   "subs": 57
   }
  ],
  "videos": [
+  {
+   "id": "_DVdjy5hU7Y",
+   "title": "ہوائی جہاز کی کھڑکیاں ہمیشہ گول کیوں ہوتی ہیں؟",
+   "date": "2027-01-01T13:13:25Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "jO8tpBRc760",
    "title": "شہد کبھی خراب کیوں نہیں ہوتا؟",
@@ -36,7 +50,7 @@
    "title": "بٹ کوائن کیا ہے؟",
    "date": "2026-12-30T15:19:37Z",
    "privacy": "public",
-   "views": 2,
+   "views": 3,
    "likes": 1,
    "comments": 0
   },
@@ -171,7 +185,7 @@
    "title": "Preparing Sehri with Aroob #ducky #duckybhai #viral #foryou #ytshorts #shortsvideo #shorts #ramadan",
    "date": "2024-05-06T14:35:26Z",
    "privacy": "public",
-   "views": 443,
+   "views": 444,
    "likes": 6,
    "comments": 0
   },
@@ -207,7 +221,7 @@
    "title": "My Wife Saying Yes To Me For 24 Hours 😂 | duckybhai | Yes for 24 hours #duckyy #duckybhai  #ytshorts",
    "date": "2024-05-03T10:05:07Z",
    "privacy": "public",
-   "views": 500,
+   "views": 501,
    "likes": 11,
    "comments": 0
   },
@@ -462,16 +476,7 @@
    "views": 4,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "tfyhQBceuaw",
-   "title": "Ghar ma Eid ki tayariyan❤😍 #duckybhai #duckybhaivlogs #viral #viralvideo #foryou #family #vlog",
-   "date": "2024-04-26T14:13:46Z",
-   "privacy": "public",
-   "views": 1232,
-   "likes": 24,
-   "comments": 0
   }
  ],
- "error": "31 Dec 23:49 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
+ "error": "01 Jan 22:29 - script writer failed: HTTP 402 from https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
 }
